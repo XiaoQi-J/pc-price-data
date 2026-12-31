@@ -1,0 +1,520 @@
+{
+  "version": "2026-12-31T14:44:08.654Z",
+  "category": "cpu",
+  "count": 57,
+  "items": [
+    {
+      "id": "p-cpu-seed-1",
+      "price": 3085,
+      "pkgPrices": {
+        "散片": 3085,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-2",
+      "price": 3085,
+      "pkgPrices": {
+        "散片": 3085,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-3",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-4",
+      "price": 1670,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 1670
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-5",
+      "price": 1700,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 1700
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-6",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-7",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-8",
+      "price": 1110,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 1110
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-9",
+      "price": 1120,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 1120
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-10",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-11",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-12",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-13",
+      "price": 2570,
+      "pkgPrices": {
+        "散片": 2570,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-14",
+      "price": 2790,
+      "pkgPrices": {
+        "散片": 2790,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-15",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-16",
+      "price": 1900,
+      "pkgPrices": {
+        "散片": 1900,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-17",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-18",
+      "price": 1175,
+      "pkgPrices": {
+        "散片": 1175,
+        "盒装": 1270
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-19",
+      "price": 1230,
+      "pkgPrices": {
+        "散片": 1230,
+        "盒装": 1370
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-20",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-21",
+      "price": 765,
+      "pkgPrices": {
+        "散片": 765,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-22",
+      "price": 935,
+      "pkgPrices": {
+        "散片": 935,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-23",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-24",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-25",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-26",
+      "price": 1755,
+      "pkgPrices": {
+        "散片": 1755,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-27",
+      "price": 1685,
+      "pkgPrices": {
+        "散片": 1685,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-28",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-29",
+      "price": 1060,
+      "pkgPrices": {
+        "散片": 1060,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-30",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-31",
+      "price": 2065,
+      "pkgPrices": {
+        "散片": 2065,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-32",
+      "price": 1515,
+      "pkgPrices": {
+        "散片": 1515,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-33",
+      "price": 850,
+      "pkgPrices": {
+        "散片": 850,
+        "盒装": 935
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-34",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-35",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-36",
+      "price": 670,
+      "pkgPrices": {
+        "散片": 670,
+        "盒装": 740
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-37",
+      "price": 860,
+      "pkgPrices": {
+        "散片": 860,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-38",
+      "price": 495,
+      "pkgPrices": {
+        "散片": 495,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-39",
+      "price": 670,
+      "pkgPrices": {
+        "散片": 670,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-40",
+      "price": 500,
+      "pkgPrices": {
+        "散片": 500,
+        "盒装": 635
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-41",
+      "price": 3915,
+      "pkgPrices": {
+        "散片": 3915,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-42",
+      "price": 2360,
+      "pkgPrices": {
+        "散片": 2360,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-43",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-44",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-45",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-46",
+      "price": 2665,
+      "pkgPrices": {
+        "散片": 2665,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-47",
+      "price": 1660,
+      "pkgPrices": {
+        "散片": 1660,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-48",
+      "price": 1355,
+      "pkgPrices": {
+        "散片": 1355,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-49",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-50",
+      "price": 1025,
+      "pkgPrices": {
+        "散片": 1025,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-51",
+      "price": 900,
+      "pkgPrices": {
+        "散片": 900,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-52",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-53",
+      "price": 845,
+      "pkgPrices": {
+        "散片": 845,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-54",
+      "price": 640,
+      "pkgPrices": {
+        "散片": 640,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-55",
+      "price": 0,
+      "pkgPrices": {
+        "散片": 0,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-56",
+      "price": 1205,
+      "pkgPrices": {
+        "散片": 1205,
+        "盒装": 0
+      },
+      "status": 1
+    },
+    {
+      "id": "p-cpu-seed-57",
+      "price": 5335,
+      "pkgPrices": {
+        "散片": 5335,
+        "盒装": 0
+      },
+      "status": 1
+    }
+  ]
+}
