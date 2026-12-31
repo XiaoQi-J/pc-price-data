@@ -1,0 +1,46 @@
+name: sync-prices
+
+on:
+  schedule:
+    # UTC 16:00 = 北京 00:00
+    - cron: '0 16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 拉取飞书价格表并生成 prices.json
+        env:
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          BITABLE_APP_TOKEN: ${{ secrets.BITABLE_APP_TOKEN }}
+          BITABLE_TABLE_ID: ${{ secrets.BITABLE_TABLE_ID }}
+          CATEGORY: cpu
+          OUT_FILE: data/exports/prices.json
+        run: node scripts/sync-prices.js
+
+      - name: 有变化则提交
+        run: |
+          git config user.name "price-bot"
+          git config user.email "price-bot@users.noreply.github.com"
+          git add data/exports/prices.json
+          if git diff --cached --quiet; then
+            echo "价格没有变化，跳过提交"
+          else
+            git commit -m "chore: sync prices $(date -u +%FT%TZ)"
+            git push
+          fi
+
+      - name: 刷新 jsDelivr 缓存
+        continue-on-error: true
+        run: curl -s "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/data/exports/prices.json" > /dev/null
